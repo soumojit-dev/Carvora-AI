@@ -18,14 +18,25 @@ The application is designed to:
 
 Predictions and market references are estimates for informational purposes. They are not appraisals, offers, or guaranteed transaction prices.
 
-## Technology
+## Technology stack
 
-| Area | Technologies |
-| --- | --- |
-| Web application | Next.js, React, TypeScript |
-| API | FastAPI, Pydantic, Uvicorn |
-| Machine learning and data | scikit-learn, pandas, NumPy, joblib |
-| Live listing reference | ReefAPI / CarWale (optional; requires a provider API key) |
+| Layer | Technology | Purpose |
+| --- | --- | --- |
+| Frontend | Next.js 16, React 19 | Web application |
+| Programming language | TypeScript | Frontend logic and type safety |
+| Styling | CSS, Tailwind CSS 4 | Interface styling and responsive layouts |
+| Backend | Python, FastAPI | API and application logic |
+| Machine learning | scikit-learn | Model pipeline and price estimation |
+| ML algorithm | Random Forest Regressor | Predicting used-car prices |
+| Data processing | pandas, NumPy | Dataset cleaning and processing |
+| Model storage | Joblib | Saving and loading trained model artifacts |
+| External data API | ReefAPI / CarWale | Optional current used-car listing references |
+| API communication | HTTP/REST | Frontend-to-backend communication |
+| Configuration | `python-dotenv` | Loading backend environment variables |
+| Prediction history | Browser `localStorage` | Storing recent predictions in the user's browser |
+| Development environment | Visual Studio Code, PowerShell | Local development environment |
+
+Live listing references require a configured ReefAPI key. The frontend and API communicate over HTTP; the API base URL can be set with `NEXT_PUBLIC_API_URL`.
 
 ## Repository structure
 
