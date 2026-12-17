@@ -1,0 +1,81 @@
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+**/.env
+**/.env.*
+!**/.env.example
+
+*.pem
+*.key
+credentials.json
+secrets.json
+
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.venv/
+env/
+ENV/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.ipynb_checkpoints/
+
+
+# ==========================================
+# NEXT.JS
+# ==========================================
+
+node_modules/
+.next/
+out/
+
+.turbo/
+.vercel/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# ==========================================
+# BUILD FILES
+# ==========================================
+
+build/
+dist/
+coverage/
+
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.log
+
+
+# ==========================================
+# EDITOR FILES
+# ==========================================
+
+.idea/
